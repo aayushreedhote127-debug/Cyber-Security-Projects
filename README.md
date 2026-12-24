@@ -1,2 +1,2 @@
 # Cyber-Security-Projects
-My beginner python cyber securith projects
+My beginner python cyber security projects
